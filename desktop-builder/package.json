@@ -1,0 +1,28 @@
+{
+  "name": "gta-selp-desktop",
+  "version": "1.0.0",
+  "description": "GTA: Selpo — Kamen na Obi Edition (Windows Desktop Build)",
+  "author": "wiesel3070-sys",
+  "main": "main.cjs",
+  "build": {
+    "appId": "com.gtaselp.kamennaobi",
+    "productName": "GTA-SELP",
+    "directories": {
+      "output": "out"
+    },
+    "win": {
+      "target": [
+        "dir"
+      ],
+      "signAndEditExecutable": false
+    },
+    "files": [
+      "main.cjs",
+      "dist/**/*"
+    ]
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  }
+}

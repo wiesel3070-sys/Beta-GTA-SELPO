@@ -1,0 +1,6 @@
+{
+  "name": "GTA: Selpo — Kamen na Obi Edition",
+  "description": "Постапокалиптический симулятор предпринимателя в фурсьюте с камнем на оби, просроченной гречкой, бабкой Зинаидой и DLC про Ямполь.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
